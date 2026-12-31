@@ -13,7 +13,7 @@ searches:
     location: "San Francisco, CA" 
   - keywords: "Software Engineer Intern"   # what you'd type in LinkedIn's search box
     location: "Houston, TX"
-    - keywords: "Software Engineer Intern"   # what you'd type in LinkedIn's search box
+  - keywords: "Software Engineer Intern"   # what you'd type in LinkedIn's search box
     location: "Dallas, TX"
   - keywords: "Electrical Engineer Intern"   # what you'd type in LinkedIn's search box
     location: "Austin, TX"             # a city, state or country, e.g. "New York, NY"
